@@ -53,15 +53,15 @@ Score 0 = Low signal · 1 = Watch · 2 = Review · 3 = Priority
 
 **Early Warning:** which operators to review first, by methane intensity and trend, with a map of battery locations.
 
-![Early Warning](dashboard_early_warning.png)
+[![Early Warning demo](dashboard_early_warning.gif)](dashboard_early_warning.mp4)
 
 **Historical:** MAV and MAGDI for 2020–2025, a breakdown by field centre → operator → battery, and recent vs historical concern.
 
-![Historical](dashboard_historical.png)
+[![Historical demo](dashboard_historical.gif)](dashboard_historical.mp4)
 
 **Data Quality:** reporting coverage, excluded operators, trend-threshold and flare-efficiency sensitivity, and methodology.
 
-![Data Quality](dashboard_data_quality.png)
+[![Data Quality demo](dashboard_data_quality.gif)](dashboard_data_quality.mp4)
 
 ## Azure resources and data model
 
